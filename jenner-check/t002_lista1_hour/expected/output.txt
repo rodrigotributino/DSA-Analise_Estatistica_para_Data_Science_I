@@ -1,0 +1,99 @@
+                                                   The Jenner System             12:27 Saturday, December 19, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                         Data Set Name        BIB.HOURS              Observations          30
+                         Member Type          DATA                   Variables             17
+                         Engine               PARQUET                Indexes               0
+                         Created              12/19/2026 12:27:12    Observation Length    144
+                         Last Modified        12/19/2026 12:27:12    Deleted Observations  0
+                         Protection                                  Compressed            NO
+                         Data Set Type                               Sorted                NO
+                         Label
+                         Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Data Set Page Size  16384
+Max Obs per Page    113
+Filename            /tmp/work/r_3f22224c93cf4dc89dbc8cf3267a6236/work/a913dfd7-a447-404e-9bcf-49853059d807/hours.parquet
+Release Created     1.5.144
+Host Created        LINUX
+Inode Number        16548023
+Access Permission   rw-r--r--
+File Size (bytes)   11186
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                             #    Variable      Type    Len
+
+                                            12    atemp         Num       8
+                                            15    casual        Num       8
+                                            17    cnt           Num       8
+                                             2    dteday        Char     10
+                                             7    holiday       Num       8
+                                             6    hr            Num       8
+                                            13    hum           Num       8
+                                             1    instant       Num       8
+                                             5    mnth          Num       8
+                                            16    registered    Num       8
+                                             3    season        Num       8
+                                            11    temp          Num       8
+                                            10    weathersit    Num       8
+                                             8    weekday       Num       8
+                                            14    windspeed     Num       8
+                                             9    workingday    Num       8
+                                             4    yr            Num       8
+
+
+                                                   The Jenner System             12:27 Saturday, December 19, 2026     2
+
+                                                  The MEANS Procedure
+
+                               Variable              Mean          Median            Mode
+                               ----------------------------------------------------------
+                               instant       8411.0000000    8411.0000000               .
+                               season           2.5000000       2.5000000       1.0000000
+                               yr               0.5000000       0.5000000       0.0000000
+                               mnth             6.2000000       6.0000000       1.0000000
+                               hr              10.4000000      10.0000000       3.0000000
+                               holiday          0.0666667       0.0000000       0.0000000
+                               weekday          3.0000000       3.0000000       3.0000000
+                               workingday       0.6000000       1.0000000       1.0000000
+                               weathersit       1.4333333       1.0000000       1.0000000
+                               temp             0.5313333       0.5800000       0.6200000
+                               atemp            0.5040433       0.5379000       0.5909000
+                               hum              0.6433333       0.6750000       0.8900000
+                               windspeed        0.2258700       0.2089500       0.1940000
+                               casual          44.0666667      22.5000000      48.0000000
+                               registered     164.6000000     118.0000000       3.0000000
+                               cnt            208.6666667     169.5000000      43.0000000
+                               ----------------------------------------------------------
+
+
+                                              Temperatura média por semana       12:27 Saturday, December 19, 2026     3
+
+                                                  The MEANS Procedure
+
+                                               Analysis Variable : temp
+
+                                                            N
+                                               weekday    Obs            Mean
+                                          -----------------------------------
+                                                     0      5       0.6760000
+
+                                                     1      4       0.4600000
+
+                                                     2      3       0.4333333
+
+                                                     3      6       0.5800000
+
+                                                     4      3       0.6266667
+
+                                                     5      4       0.4750000
+
+                                                     6      5       0.4320000
+                                          -----------------------------------
+
