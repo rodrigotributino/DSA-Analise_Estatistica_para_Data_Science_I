@@ -1,0 +1,91 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* Lista de exercícios 1
+5
+6          1 - Defina seu diretório de trabalho, onde estará o arquivo que vamos trabalhar.
+7          2 - Carregue o dataset na área de trabalho do software.
+8          3 - Calcule a média, mediana e moda do dataset.
+9          4 - Calcule a temperatura (coluna temp) média por dia da semana (coluna weekday).
+10         5 - Crie um histograma na coluna temp
+11
+12         */
+13
+14         * Exercício 1 ----------------------------------------------------- ;
+15
+16         * Criando uma biblioteca;
+17         libname bib "%sysfunc(pathname(work))";
+NOTE: Libref BIB refers to the same physical library as WORK.
+NOTE: Libref BIB was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_3f22224c93cf4dc89dbc8cf3267a6236/work/a913dfd7-a447-404e-9bcf-49853059d807
+18
+19         * diretório onde vamos importar o arquivo;
+20
+21         * Exercício 2 ----------------------------------------------------- ;
+22
+23         * Importando arquivo e salvando na biblioteca que criamos;
+24         * (amostra de linhas de Dados/hour.csv no lugar do proc import);
+25         data bib.hours;
+26         	infile datalines dsd;
+27         	input instant dteday :$10. season yr mnth hr holiday weekday workingday weathersit temp atemp hum windspeed casual registered cnt;
+28         	datalines;
+59         ;
+60         run;
+
+NOTE: The data set BIB.HOURS has 30 observations and 17 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+61
+62         * Exercício 3 --------------------------------------------------------- ;
+63
+64         * Verificando o tipo das variáveis;
+65         proc contents data = bib.hours;
+66         run;
+NOTE: PROCEDURE CONTENTS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+67
+68         * Calculando medidas de tendência central;
+69         proc means data = bib.hours mean median mode;
+70         run;
+NOTE: There were 30 observations read from the data set BIB.HOURS.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+71
+72         * Exercício 4 --------------------------------------------------------- ;
+73
+74         title "Temperatura média por semana";
+75         proc means data = bib.hours mean;
+76         	var temp;
+77         	class weekday;
+78         run;
+NOTE: There were 30 observations read from the data set BIB.HOURS.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+79
+80         * Exercício 5 ---------------------------------------------------------- ;
+81
+82         title 'Distribuição de temperatura';
+83         proc sgplot data = bib.hours;
+84           histogram temp;
+85           yaxis label = "Freq";
+86         run;
+NOTE: Listing image output written to ./ods_output/sgplot.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.12 seconds
+      cpu time            0.10 seconds
+      
+

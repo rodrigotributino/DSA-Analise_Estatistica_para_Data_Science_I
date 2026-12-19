@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_lista1_hour",
+  "source_file": "SAS/lista_1.sas",
+  "source_blob_sha": "878919e81c868895f28d925c494bacd31b5f8da8",
+  "source_commit": "630544d28d2cb491f0a6e2603310c965414244a5",
+  "notes": "Exercise list 1 (CONTENTS, MEANS with CLASS weekday, SGPLOT histogram); PROC IMPORT of hour.csv replaced by a DATA step with 30 sampled rows from Dados/hour.csv, LIBNAME path redirected to WORK directory."
+}

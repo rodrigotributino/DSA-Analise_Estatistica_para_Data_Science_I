@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-19T12:27:21.082608Z",
+  "_captured_run_id": "r_3f22224c93cf4dc89dbc8cf3267a6236",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROCEDURE CONTENTS used (Total process time):",
+    "NOTE: There were 30 observations read from the data set BIB.HOURS.",
+    "NOTE: PROCEDURE MEANS used (Total process time):",
+    "NOTE: PROCEDURE SGPLOT used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

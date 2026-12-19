@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_primeiros_comandos",
+  "source_file": "SAS/Primeiros_comandos.sas",
+  "source_blob_sha": "9ab920593d0eb11b85a09bfbd07986947ab6b51d",
+  "source_commit": "630544d28d2cb491f0a6e2603310c965414244a5",
+  "notes": "First-commands script (mycars, PROC PRINT/MEANS/CONTENTS) on sashelp.cars; only the LIBNAME path was redirected to the WORK directory."
+}

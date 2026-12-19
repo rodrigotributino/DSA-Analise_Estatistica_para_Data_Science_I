@@ -1,0 +1,72 @@
+                                     Média, valor mínimo e valor máximo de mpg_city                                    1
+                                                                                 12:27 Saturday, December 19, 2026
+
+                                                  The MEANS Procedure
+
+                                  Analysis Variable : MPG_City City miles per gallon
+
+                                    N
+                  Vehicle type    Obs            Mean         Minimum         Maximum         Std Dev
+                  -----------------------------------------------------------------------------------
+                  SUV              12      14.7500000      12.0000000      18.0000000       2.0943647
+
+                  Sedan            66      21.4393939      18.0000000      25.0000000       2.2608969
+
+                  Sports           12      17.5000000      15.0000000      20.0000000       2.1105794
+
+                  Truck             2      13.5000000      12.0000000      15.0000000       2.1213203
+
+                  Wagon             8      21.0000000      17.0000000      24.0000000       2.5071327
+                  -----------------------------------------------------------------------------------
+
+
+                                     Média, valor mínimo e valor máximo de mpg_city                                    2
+                                                                                 12:27 Saturday, December 19, 2026
+
+                                                 The CONTENTS Procedure
+
+                         Data Set Name        WORK.MYCARS            Observations          100
+                         Member Type          DATA                   Variables             16
+                         Engine               PARQUET                Indexes               0
+                         Created              12/19/2026 12:27:10    Observation Length    136
+                         Last Modified        12/19/2026 12:27:10    Deleted Observations  0
+                         Protection                                  Compressed            NO
+                         Data Set Type                               Sorted                NO
+                         Label
+                         Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Data Set Page Size  16384
+Max Obs per Page    120
+Filename            /tmp/work/r_21cf4aa637a8480a92575acff23e3582/work/a3f1dbaa-c52d-45f6-b58b-58910d722bfe/mycars.parque
+                    t
+Release Created     1.5.144
+Host Created        LINUX
+Inode Number        16548025
+Access Permission   rw-r--r--
+File Size (bytes)   13639
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                         #    Variable       Type    Len    Label
+
+                         9    Cylinders      Num       8    Number of cylinders
+                         5    DriveTrain     Char      8    Drive train type
+                         8    EngineSize     Num       8    Engine size (liters)
+                        10    Horsepower     Num       8    Maximum horsepower
+                         7    Invoice        Num       8    Invoice price
+                        15    Length         Num       8    Length in inches
+                         1    Make           Char      8    Manufacturer
+                        16    media_mpg      Num       8
+                         2    Model          Char     11    Model name
+                        11    MPG_City       Num       8    City miles per gallon
+                        12    MPG_Highway    Num       8    Highway miles per gallon
+                         6    MSRP           Num       8    Manufacturer suggested retail price
+                         4    Origin         Char      8    Region of origin
+                         3    Type           Char      8    Vehicle type
+                        13    Weight         Num       8    Weight in pounds
+                        14    Wheelbase      Num       8    Wheelbase in inches
+
